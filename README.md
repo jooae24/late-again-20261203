@@ -12,6 +12,8 @@ The program validates the line against the 159-character limit and writes it to 
 
 Three self-written variants were compared pairwise against the judge brief (reads as a late-for-work excuse, laugh in the words themselves, straight face, premise the field won't use, tight wording). The lift-mirror-coffee variant lost on sharpness — charming but soft, no real twist — and the shoes-disagreed-about-direction variant lost for a premise that goes nowhere; the calendar-paradox line won on a fresh premise with the laugh landing in the last words.
 
+A second pass added a guard to main.ts that rejects stock late excuses (alarm, traffic, dog) so the line keeps a fresh premise.
+
 ## Run it
 
 ```sh
